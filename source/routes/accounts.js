@@ -1,4 +1,4 @@
-const exporess = require('express');
+const express = require('express');
 const db = require('../db')
 const auth = require('../middleware/auth')
 

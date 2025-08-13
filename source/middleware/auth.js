@@ -1,6 +1,7 @@
 
 const jwt = require('jsonwebtoken');
-// const secret = 'secret'
+const SECRET = require('dotenv').config();
+
 module.exports = function auth(req, res, next) {
   const header = req.headers['authorization'];
   if (!header) return res.status(401).json({ error: 'Missing token' });
