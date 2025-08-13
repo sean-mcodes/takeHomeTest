@@ -27,8 +27,8 @@ The project is structured for quick setup, clear API usage, and extendability.
 ### **Installation**
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone repo
+cd repo
 
 # Install dependencies
 npm install
